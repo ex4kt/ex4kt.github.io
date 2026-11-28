@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Exactly Launcher – Mods für alle deine Spiele einfach verwalten</title>
+<meta name="description" content="Der Exactly Launcher verwaltet Mods, Profile und Spielstand-Sicherungen für beliebige Spiele und erklärt Abstürze in einfachen Worten. Kostenloser Download für Windows.">
+<meta name="color-scheme" content="dark">
+<style>
+  :root{--bg:#0e1117;--panel:#171b24;--panel-hi:#212735;--line:#2a3142;--accent:#5ec6b0;--text:#e8ecf4;--muted:#a6aec2;--info:#8ab4f8}
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 "Segoe UI",system-ui,-apple-system,sans-serif}
+  a{color:var(--info)}
+  .wrap{max-width:980px;margin:0 auto;padding:0 24px}
+  header.hero{position:relative;overflow:hidden;padding:56px 0 88px;
+    background:radial-gradient(900px 420px at 80% -10%,rgba(94,198,176,.22),transparent 60%),radial-gradient(700px 380px at 0% 0%,rgba(138,180,248,.14),transparent 60%),var(--bg)}
+  nav{display:flex;justify-content:space-between;align-items:center;margin-bottom:84px}
+  .brand{font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:14px;color:var(--text);text-decoration:none}
+  nav a.link{color:var(--muted);text-decoration:none;font-size:14px;margin-left:22px}
+  nav a.link:hover{color:var(--text)}
+  h1{font-size:clamp(40px,7vw,72px);line-height:1.15;margin:0 0 18px;font-weight:600;letter-spacing:-.01em}
+  h1 span{color:var(--accent)}
+  .lead{font-size:20px;color:var(--muted);max-width:620px;margin:0 0 34px}
+  .btn{display:inline-flex;align-items:center;gap:10px;padding:16px 30px;border-radius:12px;font-weight:600;font-size:18px;text-decoration:none;color:#06201b;
+    background:linear-gradient(135deg,#6fe0c8,#4ab4d6);box-shadow:0 6px 18px rgba(0,0,0,.4);transition:transform .15s,box-shadow .15s}
+  .btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,0,0,.5)}
+  .btn:focus-visible{outline:3px solid var(--info);outline-offset:3px}
+  .meta{margin-top:14px;color:var(--muted);font-size:14px}
+  section{padding:56px 0}
+  h2{font-size:28px;margin:0 0 8px;font-weight:600}
+  .sub{color:var(--muted);margin:0 0 30px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:16px}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:22px}
+  .card h3{margin:0 0 6px;font-size:17px;color:var(--accent)}
+  .card p{margin:0;color:var(--muted);font-size:15px}
+  ol.steps{margin:0;padding:0;list-style:none;counter-reset:s}
+  ol.steps li{counter-increment:s;position:relative;padding:0 0 22px 52px}
+  ol.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:36px;height:36px;border-radius:50%;background:var(--panel-hi);border:1px solid var(--line);display:grid;place-items:center;font-weight:600;color:var(--accent)}
+  ol.steps b{display:block}
+  ol.steps span{color:var(--muted)}
+  .note{background:var(--panel);border:1px solid #e3b341;border-radius:12px;padding:18px 20px;color:var(--muted)}
+  .note b{color:var(--text)}
+  details{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin-bottom:10px}
+  summary{cursor:pointer;font-weight:600}
+  details p{margin:10px 0 0;color:var(--muted)}
+  footer{border-top:1px solid var(--line);padding:30px 0 50px;color:var(--muted);font-size:14px}
+  code{background:var(--panel-hi);padding:2px 6px;border-radius:6px;font-size:.92em}
+  @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <nav>
+      <a class="brand" href="#">Exactly Launcher</a>
+      <div><a class="link" href="#funktionen">Funktionen</a><a class="link" href="#install">Installation</a><a class="link" href="#faq">Fragen</a></div>
+    </nav>
+    <h1>Mods für alle deine Spiele.<br><span>Ohne Gefummel.</span></h1>
+    <p class="lead">Ein Launcher für jedes Spiel in deiner Bibliothek: ein Klick zum Starten, Profile für jede Spielweise und ein Assistent, der nach einem Absturz in einfachen Worten sagt, was los war.</p>
+    <a class="btn" id="dl" href="https://github.com/ex4kt/Exactly-Launcher-Updates/releases/latest/download/Exactly-Launcher-Setup.exe">⬇ Für Windows herunterladen</a>
+    <div class="meta" id="meta">Windows 10 oder 11 · kostenlos · rund 67 MB</div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="funktionen">
+    <h2>Was der Launcher kann</h2>
+    <p class="sub">Gebaut für eine Freundesgruppe, die einfach zusammen spielen will. Jedes Spiel bekommt eigene Mods, Profile und Sicherungen.</p>
+    <div class="grid">
+      <div class="card"><h3>Mods und Profile</h3><p>Mods ein- und ausschalten, Ladereihenfolge festlegen und mehrere Profile für verschiedene Spielweisen pflegen.</p></div>
+      <div class="card"><h3>Konflikte erkennen</h3><p>Der Launcher zeigt, welche Mods sich gegenseitig überschreiben, bevor du das Spiel startest.</p></div>
+      <div class="card"><h3>Vanilla auf Knopfdruck</h3><p>Einmal ohne Mods spielen. Danach ist alles wieder genau so, wie du es verlassen hast.</p></div>
+      <div class="card"><h3>Absturz-Assistent</h3><p>Nach einem Absturz erklärt dir der Assistent die wahrscheinliche Ursache und bietet den nächsten Schritt an.</p></div>
+      <div class="card"><h3>Spielstände gesichert</h3><p>Vor jedem Start wird eine Sicherung angelegt. Wie viele behalten werden, stellst du selbst ein.</p></div>
+      <div class="card"><h3>Aktualisiert sich selbst</h3><p>Neue Versionen werden geprüft und per Klick installiert. Deine Daten bleiben dabei unangetastet.</p></div>
+    </div>
+  </section>
+
+  <section id="install">
+    <h2>So geht's</h2>
+    <p class="sub">In drei Minuten startklar.</p>
+    <ol class="steps">
+      <li><b>Installer herunterladen</b><span>Über den Knopf oben. Die Datei heißt <code>Exactly-Launcher-Setup.exe</code>.</span></li>
+      <li><b>Installieren</b><span>Doppelklick und den Schritten folgen. Der Launcher wird für dein Benutzerkonto eingerichtet.</span></li>
+      <li><b>Starten und Spiel wählen</b><span>Beim ersten Start sucht der Launcher deine Steam-Spiele. Weitere Spiele fügst du über „+ Spiel“ hinzu, auch ohne Steam. Dann Mods hinzufügen und auf Spielen drücken.</span></li>
+    </ol>
+    <div class="note"><b>⚠ Hinweis zu Windows SmartScreen:</b> Der Installer ist (noch) nicht digital signiert. Windows zeigt deshalb eventuell „Der Computer wurde durch Windows geschützt“. Klicke auf <b>Weitere Informationen</b> und dann auf <b>Trotzdem ausführen</b>. Wer ganz sicher gehen will, vergleicht die Prüfsumme (SHA-256) der Datei mit der unten genannten.</div>
+  </section>
+
+  <section id="faq">
+    <h2>Häufige Fragen</h2>
+    <p class="sub">&nbsp;</p>
+    <details><summary>Was kostet der Launcher?</summary><p>Nichts.</p></details>
+    <details><summary>Ändert der Launcher meine Spieldateien?</summary><p>Er legt nur die aktiven Mods in den Spielordner und merkt sich, was er verwaltet. Mit „Alles entfernen“ stellst du die Originale wieder her.</p></details>
+    <details><summary>Was passiert bei einem Absturz mit meinen Daten?</summary><p>Beim ersten Start wirst du gefragt, ob Fehlerberichte automatisch gesendet werden dürfen. Persönliche Angaben wie Benutzername und Rechnername werden vorher entfernt, Spielstände werden nie gesendet. Du kannst das jederzeit in den Einstellungen ändern.</p></details>
+    <details><summary>Wie deinstalliere ich den Launcher?</summary><p>Über „Apps“ in den Windows-Einstellungen. Deine Daten bleiben getrennt davon liegen, bis du sie selbst löschst.</p></details>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div id="hash"></div>
+    <p>Exactly Launcher ist ein unabhängiges Werkzeug und steht in keiner Verbindung zu den Herstellern der unterstützten Spiele. Alle Spielenamen und Marken gehören ihren jeweiligen Inhabern.</p>
+  </div>
+</footer>
+
+<script>
+// Zeigt Version, Datum und Prüfsumme der neuesten Veröffentlichung; ohne Netz bleibt der statische Text stehen.
+(async()=>{
+  try{
+    const r=await fetch("https://api.github.com/repos/ex4kt/Exactly-Launcher-Updates/releases/latest",{headers:{Accept:"application/vnd.github+json"}});
+    if(!r.ok) return;
+    const rel=await r.json();
+    const asset=(rel.assets||[]).find(a=>a.name==="Exactly-Launcher-Setup.exe");
+    if(asset){
+      document.getElementById("dl").href=asset.browser_download_url;
+      const mb=Math.round(asset.size/1048576);
+      document.getElementById("meta").textContent=`Version ${rel.tag_name.replace(/^v/,"")} · Windows 10 oder 11 · kostenlos · rund ${mb} MB`;
+      if(asset.digest&&asset.digest.startsWith("sha256:")){
+        const p=document.createElement("p");
+        p.innerHTML="SHA-256 der aktuellen Version: <code></code>";
+        p.querySelector("code").textContent=asset.digest.slice(7);
+        document.getElementById("hash").appendChild(p);
+      }
+    }
+  }catch(e){}
+})();
+</script>
+</body>
+</html>
