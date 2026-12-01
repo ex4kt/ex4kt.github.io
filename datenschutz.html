@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Datenschutzerklärung – Exactly Launcher</title>
+<meta name="description" content="Welche Daten der Exactly Launcher, die Website und der Pack-Dienst verarbeiten.">
+<meta name="color-scheme" content="dark">
+<style>
+  :root{--bg:#0e1117;--panel:#171b24;--panel-hi:#212735;--line:#2a3142;--accent:#5ec6b0;--text:#e8ecf4;--muted:#a6aec2;--info:#8ab4f8}
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 "Segoe UI",system-ui,-apple-system,sans-serif}
+  a{color:var(--info)}
+  .wrap{max-width:980px;margin:0 auto;padding:0 24px}
+  header.hero{position:relative;overflow:hidden;padding:56px 0 88px;
+    background:radial-gradient(900px 420px at 80% -10%,rgba(94,198,176,.22),transparent 60%),radial-gradient(700px 380px at 0% 0%,rgba(138,180,248,.14),transparent 60%),var(--bg)}
+  nav{display:flex;justify-content:space-between;align-items:center;margin-bottom:84px}
+  .brand{font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:14px;color:var(--text);text-decoration:none}
+  nav a.link{color:var(--muted);text-decoration:none;font-size:14px;margin-left:22px}
+  nav a.link:hover{color:var(--text)}
+  h1{font-size:clamp(40px,7vw,72px);line-height:1.15;margin:0 0 18px;font-weight:600;letter-spacing:-.01em}
+  h1 span{color:var(--accent)}
+  .lead{font-size:20px;line-height:1.6;color:var(--muted);max-width:620px;margin:0 0 34px}
+  .btn{display:inline-flex;align-items:center;gap:10px;padding:16px 30px;border-radius:12px;font-weight:600;font-size:18px;text-decoration:none;color:#06201b;
+    background:linear-gradient(135deg,#6fe0c8,#4ab4d6);box-shadow:0 6px 18px rgba(0,0,0,.4);transition:transform .15s,box-shadow .15s}
+  .btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,0,0,.5)}
+  .btn:focus-visible{outline:3px solid var(--info);outline-offset:3px}
+  .meta{margin-top:14px;color:var(--muted);font-size:14px}
+  .shot{margin:56px 0 0;border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.5)}
+  .shot img{display:block;width:100%;height:auto}
+  section{padding:56px 0}
+  h2{font-size:28px;margin:0 0 8px;font-weight:600}
+  .sub{color:var(--muted);margin:0 0 30px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:16px}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:22px}
+  .card h3{margin:0 0 6px;font-size:17px;color:var(--accent)}
+  .card p{margin:0;color:var(--muted);font-size:15px}
+  ol.steps{margin:0;padding:0;list-style:none;counter-reset:s}
+  ol.steps li{counter-increment:s;position:relative;padding:0 0 22px 52px}
+  ol.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:36px;height:36px;border-radius:50%;background:var(--panel-hi);border:1px solid var(--line);display:grid;place-items:center;font-weight:600;color:var(--accent)}
+  ol.steps b{display:block}
+  ol.steps span{color:var(--muted)}
+  .note{background:var(--panel);border:1px solid #e3b341;border-radius:12px;padding:18px 20px;color:var(--muted)}
+  .note b{color:var(--text)}
+  details{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin-bottom:10px}
+  summary{cursor:pointer;font-weight:600}
+  details p{margin:10px 0 0;color:var(--muted)}
+  footer{border-top:1px solid var(--line);padding:30px 0 50px;color:var(--muted);font-size:14px}
+  code{background:var(--panel-hi);padding:2px 6px;border-radius:6px;font-size:.92em}
+  @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto}}
+  .rel{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px 24px;margin:0 0 18px}
+  .rel h3{margin:0 0 4px;font-size:20px}
+  .rel .date{color:var(--muted);font-size:14px;margin:0 0 10px}
+  .rel .body{white-space:pre-wrap;margin:0;color:var(--text)}
+  .legal h2{font-size:22px;margin:34px 0 8px}
+  .legal p,.legal li{color:var(--text);max-width:760px}
+  .legal ul{padding-left:22px}
+  .todo{background:#3a2a10;border:1px solid #8a6a20;border-radius:6px;padding:0 6px}
+</style>
+</head>
+<body>
+<header class="hero" style="padding-bottom:30px">
+  <div class="wrap">
+    <nav style="margin-bottom:34px">
+      <a class="brand" href="./">Exactly Launcher</a>
+      <div><a class="link" href="./#funktionen">Funktionen</a><a class="link" href="./#install">Installation</a><a class="link" href="./#faq">Fragen</a><a class="link" href="changelog.html">Changelog</a></div>
+    </nav>
+    <h1 style="font-size:clamp(30px,5vw,48px);margin:0">Datenschutzerklärung</h1>
+  </div>
+</header>
+
+<main class="wrap legal">
+<section>
+<p>Stand: 1. Dezember 2026. Diese Erklärung gilt für die Website, den Download, den Exactly Launcher (Windows-Programm) und den Pack-Dienst.</p>
+
+<h2>1. Verantwortlicher</h2>
+<p>Raphael Stiedl, Österreich (Anschrift im <a href="impressum.html">Impressum</a>)<br>E-Mail: <a href="mailto:ex4ktbusiness23@gmail.com">ex4ktbusiness23@gmail.com</a></p>
+
+<h2>2. Der Launcher arbeitet lokal</h2>
+<p>Mods, Profile, Einstellungen, Spielstand-Sicherungen und Protokolle bleiben auf deinem PC im Datenordner des Launchers. Der Launcher hat kein Benutzerkonto und kein Tracking. Es gibt keine Analyse- oder Nutzungsstatistik, die ohne dein Zutun gesendet wird. Protokolldateien werden nach 14 Tagen gelöscht. Die folgenden Funktionen nehmen Kontakt zu Servern auf; jede davon wird unten beschrieben.</p>
+
+<h2>3. Website und Download (GitHub)</h2>
+<p>Die Website liegt auf GitHub Pages, der Installer und die Update-Datei auf GitHub Releases (GitHub Inc., USA, ein Unternehmen von Microsoft). Beim Aufruf und beim Download verarbeitet GitHub technisch bedingt deine IP-Adresse und Verbindungsdaten in Server-Protokollen. Die Startseite und die Changelog-Seite rufen zusätzlich die öffentliche GitHub-Schnittstelle ab, um die neueste Version, die Prüfsumme und die Änderungsliste anzuzeigen. Die Website setzt keine Cookies und bindet keine Werbung, Analyse oder fremde Schriftarten ein. Rechtsgrundlage ist das berechtigte Interesse an einer sicheren Bereitstellung (Art. 6 Abs. 1 lit. f DSGVO). Mehr dazu in der <a href="https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement">GitHub-Datenschutzerklärung</a>.</p>
+
+<h2>4. Update-Prüfung des Launchers</h2>
+<p>Der Launcher fragt beim Start höchstens einmal täglich und auf Knopfdruck bei GitHub nach einer neuen Version. Dabei sieht GitHub deine IP-Adresse. Weitere Angaben über dich werden nicht übertragen. Rechtsgrundlage: Art. 6 Abs. 1 lit. b DSGVO (Bereitstellung der Software) und lit. f.</p>
+
+<h2>5. Fehlerberichte (nur mit deiner Einwilligung)</h2>
+<p>Beim ersten Absturz fragt der Launcher, ob Fehlerberichte automatisch gesendet werden dürfen. Ohne dein Ja wird nichts gesendet. Du kannst die Einwilligung jederzeit in den Einstellungen widerrufen; bereits gesendete Berichte bleiben davon unberührt.</p>
+<ul>
+<li><b>Inhalt:</b> Protokolle des Spiels, des Mod-Frameworks und des Launchers, die Mod-Liste des Profils, Windows-Version, Prozessor, Arbeitsspeicher, Grafikkarte, Spielversion und ein optionaler Absendername, den du selbst in den Einstellungen wählst.</li>
+<li><b>Vorher entfernt:</b> Windows-Benutzername, Rechnername, Steam-Kontonummern, E-Mail- und IP-Adressen, Schlüssel und Tokens. Absturzdateien (.dmp) und Spielstände werden nicht gesendet. Die Entfernung ist automatisch und kann nicht jeden Einzelfall erfassen; Pfade oder Namen in Protokollen können Hinweise auf dich enthalten.</li>
+<li><b>Empfänger:</b> ein privater Kanal beim Dienst Discord (Discord Inc., USA). Der Bericht geht über dessen Schnittstelle (Webhook) an mich. Discord verarbeitet dabei technisch deine IP-Adresse.</li>
+<li><b>Zweck:</b> Fehler im Launcher und in Mod-Kombinationen finden und beheben.</li>
+<li><b>Speicherdauer:</b> Berichte werden höchstens 90 Tage aufbewahrt und danach gelöscht (täglich automatisch im Kanal beim Dienst Discord). Wenn du früher eine Löschung willst, schreib mir.</li>
+<li><b>Rechtsgrundlage:</b> deine Einwilligung (Art. 6 Abs. 1 lit. a DSGVO).</li>
+</ul>
+
+<h2>6. Pack-Dienst (online geteilte Mod-Packs)</h2>
+<p>Wenn du ein Pack online veröffentlichst oder lädst, nutzt der Launcher einen Server auf Cloudflare Workers und R2 (Cloudflare Inc., USA). Gespeichert werden die Pack-Liste, die hochgeladenen Mod-Dateien und ein Hash deines Bearbeitungsschlüssels. Der Schlüssel selbst bleibt nur bei dir im Launcher. Es gibt kein Konto, keinen Namen und keine E-Mail-Adresse. Cloudflare verarbeitet beim Zugriff technisch deine IP-Adresse, auch zur Missbrauchsabwehr (Begrenzung der Anfragen pro Adresse). Packs kannst du mit deinem Bearbeitungsschlüssel jederzeit löschen. Nicht mehr benötigte Dateien alter Stände werden automatisch entfernt. Was du hochlädst, kann jeder abrufen, der den Link kennt; lade keine privaten Daten hoch. Siehe auch die <a href="https://exactly-packs.exactly-packs.workers.dev/terms">Nutzungsbedingungen des Pack-Dienstes</a>. Rechtsgrundlage: Art. 6 Abs. 1 lit. b und f DSGVO.</p>
+
+<h2>7. Mod-Quellen und Spielinstallation</h2>
+<p>Nur wenn du die jeweilige Funktion nutzt, verbindet sich dein PC direkt mit diesen Diensten. Sie sehen dabei deine IP-Adresse und haben eigene Datenschutzregeln:</p>
+<ul>
+<li><b>Nexus Mods</b> (Update-Suche, Downloads): Der Launcher nutzt einen von dir eingetragenen persönlichen Nexus-Schlüssel. Er bleibt lokal gespeichert und wird nicht an mich gesendet. Nexus-Links (<code>nxm://</code>) übernimmt der Launcher nur, wenn du es in den Einstellungen einschaltest.</li>
+<li><b>Modrinth</b> (Suche und Download von Mods, Resource-Packs und Shadern).</li>
+<li><b>Framework-Laufzeit:</b> Wenn du Framework-Mods für Enshrouded nutzt und die Laufzeit fehlt, lädt der Launcher sie nach deiner Bestätigung einmalig von GitHub (Release des Framework-Herstellers). GitHub sieht dabei deine IP-Adresse.</li>
+<li><b>Minecraft-Instanzen:</b> Mojang/Microsoft (Spieldateien, Java), Fabric, Quilt, Forge und NeoForge (Loader).</li>
+</ul>
+
+<h2>8. Microsoft-Anmeldung für Minecraft</h2>
+<p>Die Anmeldung läuft über die offizielle Seite von Microsoft („Gerätecode“). Der Launcher sieht dein Passwort nie. Er speichert das erhaltene Anmelde-Token verschlüsselt mit dem Schlüssel deines Windows-Benutzers lokal auf deinem PC und sendet es nur an Microsoft, Xbox Live und Mojang, um das Spiel zu starten. Es gelangt nicht zu mir. Hinweise des Anbieters: <a href="https://privacy.microsoft.com/de-de/privacystatement">Microsoft-Datenschutzerklärung</a>.</p>
+
+<h2>9. Übermittlung in die USA</h2>
+<p>GitHub, Discord, Cloudflare und Microsoft sitzen oder verarbeiten in den USA. Die Übermittlung stützt sich auf den Angemessenheitsbeschluss der EU zum EU-US Data Privacy Framework. Laut der <a href="https://www.dataprivacyframework.gov/list">Liste des US-Handelsministeriums</a> (Stand 1. Dezember 2026) sind Discord (Status „Active – Re-certification under Review“) und Cloudflare aktiv zertifiziert. Microsoft und GitHub führen ihre Zertifizierung nach eigenen Angaben.</p>
+
+<h2>10. Deine Rechte</h2>
+<p>Du hast das Recht auf Auskunft (Art. 15), Berichtigung (Art. 16), Löschung (Art. 17), Einschränkung (Art. 18), Datenübertragbarkeit (Art. 20) und Widerspruch (Art. 21 DSGVO). Eine Einwilligung kannst du jederzeit mit Wirkung für die Zukunft widerrufen. Schreib dazu an die E-Mail-Adresse oben, bei Berichten am besten mit dem Absendernamen und dem ungefähren Zeitpunkt. Du kannst dich außerdem bei einer Datenschutz-Aufsichtsbehörde beschweren, z. B. bei der österreichischen <a href="https://www.dsb.gv.at/">Datenschutzbehörde</a> (der Betreiber sitzt in Österreich) oder der Behörde an deinem Wohnort.</p>
+
+<h2>11. Änderungen</h2>
+<p>Bekommt der Launcher neue Funktionen mit Datenübertragung, wird diese Erklärung vorher angepasst.</p>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+        <p><a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a> · <a href="lizenzen.html">Lizenzen</a> · <a href="changelog.html">Changelog</a></p>
+    <p>Der Exactly Launcher und der Pack-Dienst werden von einer Privatperson ohne Gewinnabsicht betrieben, nicht gewerblich und kostenlos. Bei Problemen, Fehlern oder Hinweisen auf rechtswidrige Inhalte bitte per E-Mail melden: <a href="mailto:ex4ktbusiness23@gmail.com">ex4ktbusiness23@gmail.com</a> · <a href="https://exactly-packs.exactly-packs.workers.dev/terms">Nutzungsbedingungen Pack-Dienst</a></p>
+    <p>Exactly Launcher ist ein unabhängiges Werkzeug und steht in keiner Verbindung zu den Herstellern der unterstützten Spiele. Alle Spielenamen und Marken gehören ihren jeweiligen Inhabern. Kein offizielles Minecraft-Produkt. Nicht von Mojang oder Microsoft genehmigt und nicht mit Mojang oder Microsoft verbunden.</p>
+  </div>
+</footer>
+
+</body>
+</html>
