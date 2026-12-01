@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Changelog – Exactly Launcher</title>
+<meta name="description" content="Was sich im Exactly Launcher mit jeder Version geändert hat.">
+<meta name="color-scheme" content="dark">
+<style>
+  :root{--bg:#0e1117;--panel:#171b24;--panel-hi:#212735;--line:#2a3142;--accent:#5ec6b0;--text:#e8ecf4;--muted:#a6aec2;--info:#8ab4f8}
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 "Segoe UI",system-ui,-apple-system,sans-serif}
+  a{color:var(--info)}
+  .wrap{max-width:980px;margin:0 auto;padding:0 24px}
+  header.hero{position:relative;overflow:hidden;padding:56px 0 88px;
+    background:radial-gradient(900px 420px at 80% -10%,rgba(94,198,176,.22),transparent 60%),radial-gradient(700px 380px at 0% 0%,rgba(138,180,248,.14),transparent 60%),var(--bg)}
+  nav{display:flex;justify-content:space-between;align-items:center;margin-bottom:84px}
+  .brand{font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:14px;color:var(--text);text-decoration:none}
+  nav a.link{color:var(--muted);text-decoration:none;font-size:14px;margin-left:22px}
+  nav a.link:hover{color:var(--text)}
+  h1{font-size:clamp(40px,7vw,72px);line-height:1.15;margin:0 0 18px;font-weight:600;letter-spacing:-.01em}
+  h1 span{color:var(--accent)}
+  .lead{font-size:20px;line-height:1.6;color:var(--muted);max-width:620px;margin:0 0 34px}
+  .btn{display:inline-flex;align-items:center;gap:10px;padding:16px 30px;border-radius:12px;font-weight:600;font-size:18px;text-decoration:none;color:#06201b;
+    background:linear-gradient(135deg,#6fe0c8,#4ab4d6);box-shadow:0 6px 18px rgba(0,0,0,.4);transition:transform .15s,box-shadow .15s}
+  .btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,0,0,.5)}
+  .btn:focus-visible{outline:3px solid var(--info);outline-offset:3px}
+  .meta{margin-top:14px;color:var(--muted);font-size:14px}
+  .shot{margin:56px 0 0;border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.5)}
+  .shot img{display:block;width:100%;height:auto}
+  section{padding:56px 0}
+  h2{font-size:28px;margin:0 0 8px;font-weight:600}
+  .sub{color:var(--muted);margin:0 0 30px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:16px}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:22px}
+  .card h3{margin:0 0 6px;font-size:17px;color:var(--accent)}
+  .card p{margin:0;color:var(--muted);font-size:15px}
+  ol.steps{margin:0;padding:0;list-style:none;counter-reset:s}
+  ol.steps li{counter-increment:s;position:relative;padding:0 0 22px 52px}
+  ol.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:36px;height:36px;border-radius:50%;background:var(--panel-hi);border:1px solid var(--line);display:grid;place-items:center;font-weight:600;color:var(--accent)}
+  ol.steps b{display:block}
+  ol.steps span{color:var(--muted)}
+  .note{background:var(--panel);border:1px solid #e3b341;border-radius:12px;padding:18px 20px;color:var(--muted)}
+  .note b{color:var(--text)}
+  details{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin-bottom:10px}
+  summary{cursor:pointer;font-weight:600}
+  details p{margin:10px 0 0;color:var(--muted)}
+  footer{border-top:1px solid var(--line);padding:30px 0 50px;color:var(--muted);font-size:14px}
+  code{background:var(--panel-hi);padding:2px 6px;border-radius:6px;font-size:.92em}
+  @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto}}
+  .rel{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px 24px;margin:0 0 18px}
+  .rel h3{margin:0 0 4px;font-size:20px}
+  .rel .date{color:var(--muted);font-size:14px;margin:0 0 10px}
+  .rel .body{white-space:pre-wrap;margin:0;color:var(--text)}
+</style>
+</head>
+<body>
+<header class="hero" style="padding-bottom:40px">
+  <div class="wrap">
+    <nav style="margin-bottom:40px">
+      <a class="brand" href="./">Exactly Launcher</a>
+      <div><a class="link" href="./#funktionen">Funktionen</a><a class="link" href="./#install">Installation</a><a class="link" href="./#faq">Fragen</a><a class="link" href="changelog.html">Changelog</a></div>
+    </nav>
+    <h1 style="font-size:clamp(32px,5vw,52px)">Changelog</h1>
+    <p class="lead" style="margin-bottom:0">Was sich mit jeder Version geändert hat. Der Launcher selbst zeigt das beim Update nicht mehr an.</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="liste">
+    <div id="releases"><p class="sub">Lade …</p></div>
+    <p><a href="https://github.com/ex4kt/Exactly-Launcher-Updates/releases">Alle Veröffentlichungen auf GitHub</a></p>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div id="hash"></div>
+    <p>Der Exactly Launcher und der Pack-Dienst werden von einer Privatperson ohne Gewinnabsicht betrieben, nicht gewerblich und kostenlos. Bei Problemen, Fehlern oder Hinweisen auf rechtswidrige Inhalte bitte per E-Mail melden: <a href="mailto:ex4ktbusiness23@gmail.com">ex4ktbusiness23@gmail.com</a> · <a href="https://exactly-packs.exactly-packs.workers.dev/terms">Nutzungsbedingungen Pack-Dienst</a></p>
+    <p>Exactly Launcher ist ein unabhängiges Werkzeug und steht in keiner Verbindung zu den Herstellern der unterstützten Spiele. Alle Spielenamen und Marken gehören ihren jeweiligen Inhabern. Kein offizielles Minecraft-Produkt. Nicht von Mojang oder Microsoft genehmigt und nicht mit Mojang oder Microsoft verbunden.</p>
+  </div>
+</footer>
+
+<script>
+// Liest die Veröffentlichungen von GitHub; der Text jeder Version ist die Beschreibung der Veröffentlichung.
+(async()=>{
+  const box=document.getElementById("releases");
+  try{
+    const r=await fetch("https://api.github.com/repos/ex4kt/Exactly-Launcher-Updates/releases?per_page=30",{headers:{Accept:"application/vnd.github+json"}});
+    if(!r.ok) throw 0;
+    const list=(await r.json()).filter(x=>!x.draft);
+    box.textContent="";
+    for(const rel of list){
+      const d=document.createElement("div"); d.className="rel";
+      const h=document.createElement("h3"); h.textContent="Version "+rel.tag_name.replace(/^v/,"");
+      const t=document.createElement("p"); t.className="date"; t.textContent=new Date(rel.published_at).toLocaleDateString("de-DE",{year:"numeric",month:"long",day:"numeric"});
+      const b=document.createElement("p"); b.className="body"; b.textContent=(rel.body||"").trim()||"Keine Beschreibung.";
+      d.append(h,t,b); box.appendChild(d);
+    }
+    if(!list.length) box.textContent="Noch keine Veröffentlichungen.";
+  }catch(e){ box.textContent="Die Liste konnte nicht geladen werden. Sie steht auch auf GitHub (Link unten)."; }
+})();
+</script>
+</body>
+</html>
